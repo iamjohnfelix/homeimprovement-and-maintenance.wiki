@@ -19,7 +19,8 @@ Not all stainless steel is created equal, and understanding the grades can help 
 
 **Grade 316:** If the bench will be exposed to harsh chemicals, saltwater, or high-moisture environments, Grade 316 is superior due to its enhanced corrosion resistance.
 
-Grade 304 is sufficient for most indoor applications. However, investing in Grade 316 can extend the bench's lifespan in tougher conditions.
+**Grade 304** Is sufficient for most indoor applications. However, investing in Grade 316 can extend the bench's lifespan in tougher conditions.
+
 ## Compare Prices and Reviews
 Shopping for stainless steel benches online offers the advantage of comparing prices across multiple retailers. While budget is important, avoid compromising quality for cost. Extremely cheap options may use lower-grade materials that corrode or wear out quickly. Look for trusted suppliers who provide a balance of affordability and durability.
 
