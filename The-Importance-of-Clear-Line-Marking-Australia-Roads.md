@@ -1,7 +1,5 @@
 Road safety relies on many factors, and one of the most essential is the clarity of road markings. Clear and visible lines guide drivers, cyclists, and pedestrians, helping to reduce confusion and prevent accidents. Without them, even well-constructed roads can quickly become hazardous, especially in busy or high-speed areas. Line marking is more than just paint on the ground it’s a fundamental part of safe and efficient road use.
 
-https://group1linemarking.com.au/wp-content/uploads/2019/04/10-1224x643.jpg
-
 ## Enhancing Road Safety
 Line marking in Australia plays a vital role in keeping all road users safe. Clear lines separate traffic lanes, highlight pedestrian crossings, and show safe zones for stopping or turning. When [line marking Australia](https://linemarkingaustralia.com.au/) is bright and easy to see, drivers can make quick and confident decisions. This reduces the likelihood of sudden swerves, lane drifting, or dangerous overtaking.
 
